@@ -1,0 +1,28 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    background-color:darkgray;
+    display: flex;
+    justify-content:normal;
+    align-items: normal;
+    height: 100vh;
+    margin: 10;
+    
+}
+
+h1{
+    color: white;
+}
+
+button {
+    background-color: dimgray;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:dimgray;
+}
